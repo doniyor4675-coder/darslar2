@@ -1,1 +1,2 @@
-print('salom')
+for i in range(10):
+    print('Salom')
